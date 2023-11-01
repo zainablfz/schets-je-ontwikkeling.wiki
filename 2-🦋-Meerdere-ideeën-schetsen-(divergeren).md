@@ -1,7 +1,7 @@
 Aan de hand van de verzamelde informatie heb ik drie ideeën geschetst voor mijn praatplaat. Dit helpt om mijn ontwikkeling te visualiseren.
 
 
-![IMG_4783](https://github.com/zainablfz/schets-je-ontwikkeling/assets/144009548/2dd4a7b9-8034-4ed5-8cfc-475e8126723b)
+![IMG_4783](https://github.com/zainablfz/schets-je-ontwikkeling/assets/144009548/4387517a-e26a-4fb9-938f-ceb607377f95)
 
 
 
