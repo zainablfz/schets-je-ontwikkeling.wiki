@@ -1,1 +1,8 @@
-hi
+Uiteindelijk heb ik voor idee 2 gekozen. Dit heb ik gekozen omdat dit een best grote rol in mijn leven speelt op dit moment en wat invloed heeft op mijn studie. 
+
+Uitleg praatplaat:
+
+De titel van mijn praatplaat is 'My Jour-Knee'. Dit gaat namelijk over dat ik naar mijn doel(en) aan het toewerken ben. Dit geldt uiteraard voor de studie, maar ook voor mijn revalidatie. Vandaar dat er ook in de titel naar wordt verwezen.  
+
+Hierbij begint het dat ik met een rolstoel het ziekenhuis in ga met nog geen enkel idee wat er op mijn pad afkomt. Vervolgens zijn er krukken die dienen voor steun en begeleiding, die ik nodig heb voor het leren van dit vakgebied. Daaropvolgend is er een poppetje die een oefening doet, want dat is erg belangrijk om veel te oefenen, dit geldt namelijk ook voor het coderen. Tot slot is er een doel getekend met een bal wat uiteindelijk mijn einddoel is van mijn revalidatie en ook graag mezelf wil ontwikkelen tot een frontend designer & developer.
+![IMG_4778](https://github.com/zainablfz/schets-je-ontwikkeling/assets/144009548/4a5bc178-fa38-44a3-bb1b-6fd5bd6be0f5)
