@@ -8,5 +8,6 @@ Hierbij begint het dat ik met een rolstoel het ziekenhuis in ga met nog geen enk
 
 Ik heb ervoor gekozen om een analoog kleurenpalet te gebruiken. Dit vind ik er mooier uitzien en 
 
+![IMG_4778](https://github.com/zainablfz/schets-je-ontwikkeling/assets/144009548/99e61bf9-5b4e-49b9-93c5-df0ac5c23af1)
 
-![IMG_4778](https://github.com/zainablfz/schets-je-ontwikkeling/assets/144009548/4a5bc178-fa38-44a3-bb1b-6fd5bd6be0f5)
+
