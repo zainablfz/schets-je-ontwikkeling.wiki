@@ -1,6 +1,6 @@
 Uiteindelijk heb ik voor idee 2 gekozen. Dit heb ik gekozen omdat dit een best grote rol in mijn leven speelt op dit moment en wat invloed heeft op mijn studie. 
 
-Uitleg praatplaat:
+## Uitleg praatplaat
 
 De titel van mijn praatplaat is 'My Jour-Knee'. Dit gaat namelijk over dat ik naar mijn doel(en) aan het toewerken ben. Dit geldt uiteraard voor de studie, maar ook voor mijn revalidatie. Vandaar dat er ook in de titel naar wordt verwezen.  
 
